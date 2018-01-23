@@ -17,14 +17,6 @@
 | ss6json | { "server": "ss6.org", "server_port": 8388, "password": "passwd", "method": "aes-128-gcm" } | |
 | vps相关信息 | | 服务商，实例ID等等 |
 | dns相关信息 | | |
-
-**节点状态（经理维护）**
-
-| 字段 | 值 | 释义 |
-| --- | --- | --- |
-| CN | Passing, Failing | watcher |
-| ss4 | Passing, Failing | tester, v4 |
-| ss6 | Passing, Failing | tester, v6 |
 | cleaning | 1, 0 | isCleaning |
 
 ### 任务表
