@@ -3,6 +3,7 @@
 | --- | --- | --- |
 | ID | | |
 | 类型 | watcher, tester, cleaner | |
+| 4/6 | 4, 6, 10 | tester 支持的网络类型 |
 | 名字 | host-name | |
 | 时间 | | |
 
@@ -12,8 +13,10 @@
 | ID | | |
 | 地址4 | 0.0.0.0 | |
 | 地址6 | fe80:: | |
-| ssjson | { "server_port": 8388, "password": "passwd", "method": "aes-128-gcm" } | |
+| ss4json | { "server": "ss.org", "server_port": 8388, "password": "passwd", "method": "aes-128-gcm" } | |
+| ss6json | { "server": "ss6.org", "server_port": 8388, "password": "passwd", "method": "aes-128-gcm" } | |
 | vps相关信息 | | 服务商，实例ID等等 |
+| dns相关信息 | | |
 
 **节点状态（经理维护）**
 
